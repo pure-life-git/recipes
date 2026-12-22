@@ -1,0 +1,44 @@
+# Pantry Stock List
+
+- Kosher salt
+- Black pepper
+- Olive oil
+- Canola oil
+- Apple cider vinegar
+- White vinegar
+- Balsamic vinegar
+- Rice vinegar
+- Flour
+- Baking soda
+- Baking powder
+- Vanilla extract
+- Sugar
+- Brown sugar
+- Honey
+- Long grain rice
+- Pasta
+- Breadcrumbs
+- Popcorn
+- Oats
+- Beans
+- Tomato paste
+- Canned tuna
+- Cayenne pepper
+- Chile powder
+- Crushed red pepper
+- Fennel seed
+- Garlic powder
+- Onion powder
+- Ground cinnamon
+- Ground cloves
+- Ground cumin
+- Ground ginger
+- Dried oregano
+- Smoked paprika
+- Dried rosemary
+- Dried thyme
+- Whole nutmeg
+- italian seasoning
+- dried basil
+- dried parsley
+-
